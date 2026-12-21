@@ -2,7 +2,7 @@
 
 # a5120emu / k8915emu / prg710emu / pc1715emu / p8000emu / mc80emu — Kurzhandbuch
 
-Version 0.4.0-beta
+Version 0.5.0-beta
 
 Dieses Programm ist ein Emulator für Bürocomputer. Es enthält den **A5120 Emulator**
 (`a5120emu`), den **K8915 Emulator** (`k8915emu`), den **PRG710 Emulator**

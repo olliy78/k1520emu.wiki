@@ -2,7 +2,7 @@
 
 # K1520 Kermit — Handbuch
 
-Version 0.4.0-beta
+Version 0.5.0-beta
 
 K1520 Kermit überträgt Dateien zwischen diesem Rechner und einem anderen Rechner, auf dem ebenfalls
 ein Kermit-Programm läuft. Gedacht ist es vor allem für die **WEGA im P8000-Emulator** (`p8000emu`).

@@ -2,7 +2,7 @@
 
 # k1520DiskTool — Kurzhandbuch
 
-Version 0.4.0-beta
+Version 0.5.0-beta
 
 Dieses Werkzeug holt Dateien von Disketten der K1520-Rechner (A5120, A5130, PC 1715 …)
 auf den heutigen Rechner und schreibt sie zurück. Es liest und schreibt die
